@@ -7,6 +7,7 @@
 ## Rails 공부
 
 * [Model basics] (http://guides.rubyonrails.org/active_record_basics.html)
+* [Active Record란] (http://rubykr.github.io/rails_guides/association_basics.html)
 * [Routing과 url helper, 관련 erb 스크립트] (http://guides.rubyonrails.org/routing.html)
 
 ## 유용한 자료들
