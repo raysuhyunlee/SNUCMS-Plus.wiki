@@ -1,13 +1,13 @@
 ## Git 공부
 
-* [branch와 merge, 그리고 conflict 처리](https://git-scm.com/book/ko/v1/Git-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EB%B8%8C%EB%9E%9C%EC%B9%98%EC%99%80-Merge%EC%9D%98-%EA%B8%B0%EC%B4%88)
-
-* [Rebase와 Merge 올바르게 사용하기](https://dogfeet.github.io/articles/2012/git-merge-rebase.html)
+* [Github 이슈 제대로 사용하기] (https://guides.github.com/features/issues/)
+* [branch와 merge, 그리고 conflict 처리] (https://git-scm.com/book/ko/v1/Git-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EB%B8%8C%EB%9E%9C%EC%B9%98%EC%99%80-Merge%EC%9D%98-%EA%B8%B0%EC%B4%88)
+* [Rebase와 Merge 올바르게 사용하기] (https://dogfeet.github.io/articles/2012/git-merge-rebase.html)
 
 ## Rails 공부
 
-### Rails Model basics
-http://guides.rubyonrails.org/active_record_basics.html
+* [Model basics] (http://guides.rubyonrails.org/active_record_basics.html)
+* [Routing과 url helper, 관련 erb 스크립트] (http://guides.rubyonrails.org/routing.html)
 
 ## 유용한 자료들
 
