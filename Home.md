@@ -1,12 +1,17 @@
-##즐공부
+## Git 공부
+
+### branch와 merge
+https://git-scm.com/book/ko/v1/Git-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EB%B8%8C%EB%9E%9C%EC%B9%98%EC%99%80-Merge%EC%9D%98-%EA%B8%B0%EC%B4%88
+
+### Rebase 및 Merge 사용법
+https://dogfeet.github.io/articles/2012/git-merge-rebase.html
+
+## Rails 공부
 
 ### Rails Model basics
 http://guides.rubyonrails.org/active_record_basics.html
 
-### git Rebase 및 Merge 사용법
-https://dogfeet.github.io/articles/2012/git-merge-rebase.html
-
-##유용한 자료들
+## 유용한 자료들
 
 ### Rails naming convention
 http://itsignals.cascadia.com.au/?p=7
