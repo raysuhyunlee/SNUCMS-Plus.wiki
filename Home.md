@@ -13,5 +13,6 @@
 ## 유용한 자료들
 
 * [Rails naming convention] (http://itsignals.cascadia.com.au/?p=7)
+* [Travis rails에 맞게 셋업하기] (https://matthew.mceachen.us/blog/how-to-test-your-rails-application-with-travis-ci-on-different-databases-engines-1220.html)
 
 
