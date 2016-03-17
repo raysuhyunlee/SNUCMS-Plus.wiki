@@ -15,7 +15,7 @@
 * Course create/destroy (Admin)
 
 ### Feed
-* user(personal) timeline, course calendar
+* user(personal) timeline, course timeline
  * Listening issue tracker
 * Crawling websites and post issues (automatically)
 * Email service
