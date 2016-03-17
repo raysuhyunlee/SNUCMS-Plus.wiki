@@ -26,12 +26,13 @@
 * show issues for private/course/group (group's issue)
 
 ### Issue tracking
-* New issue tracker - with Wiki
+* New issue tracker
  * sort by recent/due/types
-* Old issue repository - with Wiki
+* Old issue repository
  * sort by years?
 * for courses, groups, users
-* comments
+* Comments
+ * Convenient tagging using '#', '@' (other issues and wiki pages)
 
 ### Wiki
 * Intro
