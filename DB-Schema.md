@@ -7,23 +7,23 @@
 * [School](#school)
 
 ## User
-| column | type | contents
+| column | type | remarks
 | --- | --- | --- |
 | name | `string` |
 | pass | `string` |
 | picture | `string` | url of picture
 
 ## Course
-column | type
----|---
+column | type | remarks
+---|---|---
 title | `string`
 course_num | `string`
-school | `reference`
-professor | `reference`
-urls | `reference`
-issues | `reference`
-wiki | `reference`
-past_lecture | `reference`
+school | | `belongs_to :school`
+professor | | `belongs_to :professor`
+urls | | `has_many :urls`
+issues | | `has_many :issues`
+wiki | | `has_many :wikis`
+past_course | `references :course` | 
 
 ## Group
 column | type
