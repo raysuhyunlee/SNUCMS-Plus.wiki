@@ -1,4 +1,10 @@
-* [User]([[User]])
+* [User](#user)
+* [Course](#course)
+* [Group](#group)
+* [Issue](#issue)
+* [Wiki](#wiki)
+* [Professor](#professor)
+* [School](#school)
 
 ## User
 | column | type | contents
@@ -43,3 +49,8 @@ column | type | contents
 --- | --- | ---
 name | `string`
 picture | `string` | url of picture
+
+## School
+column | type
+--- | ---
+name | `string`
