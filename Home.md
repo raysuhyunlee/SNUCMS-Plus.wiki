@@ -14,5 +14,6 @@
 
 * [Rails naming convention] (http://itsignals.cascadia.com.au/?p=7)
 * [Travis rails에 맞게 셋업하기] (https://matthew.mceachen.us/blog/how-to-test-your-rails-application-with-travis-ci-on-different-databases-engines-1220.html)
+* [Rails에서 babel 사용하기](http://nandovieira.com/using-es6-with-asset-pipeline-on-ruby-on-rails)
 
 
