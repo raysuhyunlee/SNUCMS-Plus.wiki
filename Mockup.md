@@ -16,6 +16,9 @@ using "Balsamiq Mockups 3"
 ![user page](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/User%20Page.png)
 
 ## Course page
+![course page](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/Cource%20Page.png)
+
+## Issue page
 추가바람
 
 ## Wiki page
