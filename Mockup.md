@@ -12,6 +12,7 @@ using "Balsamiq Mockups 3"
 스크롤바가 좀 못생겼지만 넘어가자.
 
 ![main page (calendar)](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/Main%20Page%20(calendar).png)
+달력이 한 칸에 여러 일정을 표시할 수 없게 생겼지만 넘어가자.
 
 ## User page
 ![user page](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/User%20Page.png)
