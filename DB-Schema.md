@@ -12,6 +12,13 @@
 | name | `string` |
 | pass | `string` |
 | picture | `string` | url of picture
+| name | `string` |
+| student_id | int | 학번
+| school | | `belongs_to :school`
+| college | `string` | 학부
+| major | `string` | 학과
+| follow_courses | `has_many :courses` |
+| follow_groups | `has_many :groups` |
 
 ## Course
 column | type | remarks
