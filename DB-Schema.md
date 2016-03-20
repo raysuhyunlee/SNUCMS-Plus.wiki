@@ -19,6 +19,7 @@
 | major | `string` | 학과
 | follow_courses | `has_many :courses` |
 | follow_groups | `has_many :groups` |
+| issues |  | `has_many :issues` (내가 작성한 이슈들)
 
 ## Course
 column | type | remarks
