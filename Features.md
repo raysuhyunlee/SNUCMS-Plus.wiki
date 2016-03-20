@@ -1,11 +1,11 @@
-## Main features
-### User
+# Main features
+## User
 * Register/bye
 * Login/logout - session
 * User private page
 * Group create/join
 
-### Course
+## Course
 * Course page
  * Course information
  * Timeline (for that course)
@@ -14,18 +14,18 @@
 * Course search
 * Course create/destroy (Admin)
 
-### Feed
+## Feed
 * user(personal) timeline, course timeline
  * Listening issue tracker
 * Crawling websites and post issues (automatically)
 * Email service
 
-### Calendar
+## Calendar
 * user(shared) calendar, group calendar
  * Listening issue tracker
 * show issues for private/course/group (group's issue)
 
-### Issue tracking
+## Issue tracking
 * New issue tracker
  * sort by recent/due/types
 * Old issue repository
@@ -34,7 +34,7 @@
 * Comments
  * Convenient tagging using '#', '@' (other issues and wiki pages)
 
-### Wiki
+## Wiki
 * Intro
  * Categories
  * Short pages
