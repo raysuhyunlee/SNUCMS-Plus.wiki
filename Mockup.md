@@ -1,24 +1,23 @@
-## Mockup
+using "Balsamiq Mockups 3"
+---
 
-**using "Balsamiq Mockups 3"**
-
-### Login page
+## Login page
 ![login page (logout)](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/Login%20Page%20(logout).png)
 
 ![login page (login)](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/Login%20Page%20(login).png)
 
 ![login page (sign up)](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/Login%20Page%20(sign%20up).png)
 
-### Main page
+## Main page
 ![main page (timeline)](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/Main%20Page%20(timeline).png)
 
 ![main page (calendar)](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/Main%20Page%20(calendar).png)
 
-### User page
+## User page
 ![user page](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/User%20Page.png)
 
-### Course page
+## Course page
 추가바람
 
-### Wiki page
+## Wiki page
 추가바람
