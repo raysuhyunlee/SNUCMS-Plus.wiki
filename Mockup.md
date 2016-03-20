@@ -15,7 +15,7 @@ using "Balsamiq Mockups 3"
 ![main page (calendar)](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/Main%20Page%20(calendar).png)
 
 ### User page
-추가바람
+![user page](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/User%20Page.png)
 
 ### Wiki page
 추가바람
