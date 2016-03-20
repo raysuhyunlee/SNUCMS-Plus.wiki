@@ -1,6 +1,6 @@
 ## Mockup
 
-** using "Balsamiq Mockups 3"
+**using "Balsamiq Mockups 3"**
 
 ### Login page
 ![login page (logout)](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/Login%20Page%20(logout).png)
