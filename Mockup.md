@@ -1,16 +1,16 @@
 ## Mockup
 
 ### Login page
-![login page (logout)](imgur.com/mSudlhc)
+![login page (logout)](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/Login%20Page%20(logout).png)
 
-![login page (login)](imgur.com/VBuCxoj)
+![login page (login)](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/Login%20Page%20(login).png)
 
-![login page (sign up)](imgur.com/D0zUf8D)
+![login page (sign up)](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/Login%20Page%20(sign%20up).png)
 
 ### Main page
-![main page (timeline)](imgur.com/EslfWfx)
+![main page (timeline)](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/Main%20Page%20(timeline).png)
 
-![main page (calendar)](imgur.com/qmPh282)
+![main page (calendar)](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/Main%20Page%20(calendar).png)
 
 ### User page
 추가바람
