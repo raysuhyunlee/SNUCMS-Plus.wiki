@@ -9,20 +9,19 @@ using "Balsamiq Mockups 3"
 
 ## Main page
 ![main page (timeline)](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/Main%20Page%20(timeline).png)
-스크롤바가 좀 못생겼지만 넘어가자.
 
 ![main page (calendar)](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/Main%20Page%20(calendar).png)
-달력이 한 칸에 여러 일정을 표시할 수 없게 생겼지만 넘어가자.
 
 ## User page
 ![user page](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/User%20Page.png)
 
 ## Course page
 ![course page](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/Cource%20Page.png)
-뭔가 타임라인이 앞과 다르게 생겼지만 넘어가자.
 
 ## Issue page
-추가바람
+![issue page (index)](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/Issue%20Page%20(index).png)
+
+![issue page (entry)](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/Issue%20Page%20(entry).png)
 
 ## Wiki page
 추가바람
