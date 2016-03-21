@@ -23,5 +23,7 @@ using "Balsamiq Mockups 3"
 
 ![issue page (entry)](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/Issue%20Page%20(entry).png)
 
+![issue page (comment)](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/Issue%20Page%20(comment).png)
+
 ## Wiki page
 추가바람
