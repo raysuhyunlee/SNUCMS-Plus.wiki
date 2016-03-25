@@ -42,5 +42,5 @@
  * DIY system?
 * Categories, pages
  * Supporting LaTex, Images, File uploading, Markdown
-* Version Control
+* Version Control  
  일주일 단위로 백업, 일주일 내의 변경 사항은 git과 같이 delta 방식으로 저장. 백업하면서 일주일 단위 변경 사항을 합쳐서 하나의 데이터로 만듬.
