@@ -43,8 +43,13 @@ column | type
 title | `string`
 contents | `text`
 comments | `reference` |
+tag | 'reference' |
 timestamp | 
 
+## IssueTag
+column | type
+--- | ---
+tag | 'string'
 
 ## Wiki
 column | type
