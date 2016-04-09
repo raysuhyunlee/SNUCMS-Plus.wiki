@@ -13,6 +13,7 @@
 * [Migration이란] (http://rubykr.github.io/rails_guides/migrations.html)
 * [Routing과 url helper, 관련 erb 스크립트] (http://guides.rubyonrails.org/routing.html)
 * [Layout과 rendering] (http://guides.rubyonrails.org/layouts_and_rendering.html)
+* [Rails form_for 명세] (http://api.rubyonrails.org/classes/ActionView/Helpers/FormHelper.html)
 
 ## 유용한 자료들
 
