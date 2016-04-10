@@ -21,3 +21,4 @@
 * [Travis rails에 맞게 셋업하기] (https://matthew.mceachen.us/blog/how-to-test-your-rails-application-with-travis-ci-on-different-databases-engines-1220.html)
 * [Rails에서 babel 사용하기](http://nandovieira.com/using-es6-with-asset-pipeline-on-ruby-on-rails)
 * [[HTML] ul li 태그로 테이블처럼 사용하기](http://ghkdxodn.tistory.com/m/post/28)
+* [Rails editor using markdown & code highlighter](http://scriptylab.com/articles/10)
