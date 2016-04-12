@@ -30,7 +30,7 @@ school | | `belongs_to :school`
 professor | | `belongs_to :professor`
 urls | | `has_many :urls`
 issues | | `has_many :issues`
-wiki | | 
+wiki | | `belongs_to :wiki`
 past_course | `references :course` | 
 
 ## Group
