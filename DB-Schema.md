@@ -42,7 +42,7 @@ column | type
 column | type
 --- | ---
 title | `string`
-contents | `text`
+contents | `text` (첫 코멘트로 대체 예정)
 comments | `reference` |
 tag | `reference`|
 timestamp | 
