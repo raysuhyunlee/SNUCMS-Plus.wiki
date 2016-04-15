@@ -22,3 +22,4 @@
 * [Rails에서 babel 사용하기](http://nandovieira.com/using-es6-with-asset-pipeline-on-ruby-on-rails)
 * [[HTML] ul li 태그로 테이블처럼 사용하기](http://ghkdxodn.tistory.com/m/post/28)
 * [Rails editor using markdown & code highlighter](http://scriptylab.com/articles/10)
+* [Ruby coding style guide: 한국어!](https://github.com/dalzony/ruby-style-guide/blob/master/README-koKR.md#루비-스타일-가이드)
