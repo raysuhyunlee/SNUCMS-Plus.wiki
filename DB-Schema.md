@@ -1,6 +1,5 @@
 * [User](#user)
 * [Course](#course)
-* [Group](#group)
 * [Issue](#issue)
 * [Comment](#comment)
 * [Wiki](#wiki)
@@ -19,7 +18,6 @@
 | college | `string` | 학부
 | major | `string` | 학과
 | follow_courses | `references :courses` |
-| follow_groups | `references :groups` |
 | issues |  | `references :issues, as: :have_issue` (내가 작성한 이슈들)
 
 ## Course
@@ -34,23 +32,19 @@ issues | | `references :issues`
 wiki | | `belongs_to :wiki`
 past_course | `references :course` | 
 
-## Group
-column | type
---- | ---
-
 ## Issue
 column | type
 --- | ---
 title | `string`
-comments | `reference` |
-tag | `reference`|
+comments | `references :comment` |
+tag | `reference :tag`|
 timestamp | 
 
 ## Comment
 column | type
 --- | ---
 contents | `text`
-commenter | `reference` |
+commenter | `reference :user` |
 timestamp | 
 
 ## IssueTag
