@@ -8,8 +8,8 @@
  
  
 ###Table of Contents
-* [Abstract](#1. Abstract)
-* [Introduction](#2. Introduction)
+* [Abstract](#1.-abstract)
+* [Introduction](#2.-introduction)
 * [Background Study](#3. Background Study)
 * [Goal/Problem & Requirements](#4. Goal/Problem & Requirements)
 * [Approach](#5. Approach)
