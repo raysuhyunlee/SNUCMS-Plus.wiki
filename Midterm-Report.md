@@ -182,6 +182,7 @@ Documentation이 잘 이루어져있으며, Bootstrap과는 달리 명료한 cla
 ## 6.2. Model-View-Controller Architecture Diagram
 ![MVC architecture diagram](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/MVC%20arcitecture.png)
   위의 diagram은 위에서 아래로 각각 간략화한 VIew - Controller - Model 들의 내용과 그 관계를 나타낸다.
+
 - Model - Controller connection은 Rails built-in API를 통해 이루어진다.
 - Controller - Ciew connection은 Rest API를 통해 이루어진다.
 - Server - Client data transfer는 JSON on HTTP를 통해 이루어진다.
@@ -191,26 +192,31 @@ Documentation이 잘 이루어져있으며, Bootstrap과는 달리 명료한 cla
 
 ### 6.3.1. Account, User controller
 ![account, user controller](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/Account_User.png)
-  Account Controller는 계정을 관리하는 controller로, sign-in, sign-up 등의 view에서 요청을 받아 user model의 정보를 확인, 생성, 수정한다. Action으로는 sessions/new, sessions/create, sessions/destroy, accounts/registreations/cancel, accounts/registreations/create, accounts/registreations/new, accounts/registreations/edit, accounts/registreations/update, accounts/registreations/destroy 등이 있다.
 
-  User Controller는 사용자 정보를 관리하는 controller로, user personal, config 등의 view에서 요청을 받아 user, course, issue model의 정보를 확인, 생성, 수정한다. Action으로는 index, subscribe_list, issue_list 등이 있다.
+Account Controller는 계정을 관리하는 controller로, sign-in, sign-up 등의 view에서 요청을 받아 user model의 정보를 확인, 생성, 수정한다. Action으로는 sessions/new, sessions/create, sessions/destroy, accounts/registreations/cancel, accounts/registreations/create, accounts/registreations/new, accounts/registreations/edit, accounts/registreations/update, accounts/registreations/destroy 등이 있다.
+
+User Controller는 사용자 정보를 관리하는 controller로, user personal, config 등의 view에서 요청을 받아 user, course, issue model의 정보를 확인, 생성, 수정한다. Action으로는 index, subscribe_list, issue_list 등이 있다.
 
 ### 6.3.2. Home controller
 ![home controller](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/Home.png)
- Home Controller는 home view에 대응하는 controller로, home view에서 요청을 받아 user, course model의 정보를 확인, 생성, 수정한다. Action으로는 index, timeline, calendar 등이 있다.
+
+Home Controller는 home view에 대응하는 controller로, home view에서 요청을 받아 user, course model의 정보를 확인, 생성, 수정한다. Action으로는 index, timeline, calendar 등이 있다.
 
 ### 6.3.3. Course Controller
 ![course controller](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/Course.png)
-   Course Controller는 강의를 관리하는 controller로, course view에서 요청을 받아 course model의 정보를 확인, 생성, 수정한다. Action으로는 show, create, delete, update, subscribe, new edit 등이 있다.
+
+Course Controller는 강의를 관리하는 controller로, course view에서 요청을 받아 course model의 정보를 확인, 생성, 수정한다. Action으로는 show, create, delete, update, subscribe, new edit 등이 있다.
 
 ### 6.3.4. Issue, Comment Controller
 ![issue comment controller](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/Issue_Comment.png)
-  Issue Controller는 issue를 관리하는 controller로, board, issue 등의 view에서 요청을 받아 issue model의 정보를 확인, 생성, 수정한다. Action으로는 show, create, delete, update, subscribe, new, index 등이 있다.
-  Comment Controller는 issue에 종속되는 comment를 관리하는 controller로, issue 등의 view에서 요청을 받아 comment model의 정보를 확인, 생성, 수정한다. Action으로는 create, delete, update 등이 있다.
+
+Issue Controller는 issue를 관리하는 controller로, board, issue 등의 view에서 요청을 받아 issue model의 정보를 확인, 생성, 수정한다. Action으로는 show, create, delete, update, subscribe, new, index 등이 있다.
+Comment Controller는 issue에 종속되는 comment를 관리하는 controller로, issue 등의 view에서 요청을 받아 comment model의 정보를 확인, 생성, 수정한다. Action으로는 create, delete, update 등이 있다.
 
 ### 6.3.5. Wiki Controller
 ![wiki controller](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/Wiki.png)
-  WIki Controller는 wiki page를 관리하는 controller로, wiki 등의 view에서 요청을 받아 wiki model의 정보를 확인, 생성, 수정한다. Action으로는 show, create, delete, update, new, edit 등이 있다.
+
+Wiki Controller는 wiki page를 관리하는 controller로, wiki 등의 view에서 요청을 받아 wiki model의 정보를 확인, 생성, 수정한다. Action으로는 show, create, delete, update, new, edit 등이 있다.
 
 # 7. Implementation Spec
 ## 7.1.  Front-end User Interface
