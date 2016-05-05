@@ -21,12 +21,12 @@
 * [Schedule](#11. Schedule)
 
 
-# 1.  Abstract
+# 1. Abstract
 
  SLecE는 web framework 중 하나인 rails를 이용하여 course에 대한 feed service, scheduling service, issue tracking service, wiki service 등을 제공하는 통합 platform을 제작하는 것을 목적으로 한다.
 
-# 2. 	Introduction
-## 2.1.      프로젝트 수행 동기 및 중요성
+# 2. Introduction
+## 2.1. 프로젝트 수행 동기 및 중요성
   인터넷을 통한 교수자, 수강생 간의 정보 교환은 강의의 많은 비중을 차지하고 있다. 학교에서 공식적으로 사용하는 웹 사이트인 ETL에서는 교수자와 조교가 강의 자료, 수업 공지, 참고자료 등을 올리고, 수강생이 간단한 댓글을 달거나 혹은 게시판에 글을 올려 질문하는 방식으로 정보를 교환한다. 또한 많은 전공 과목 교수자가 사용하는 연구실 홈페이지의 경우, 보통 일방적으로 강의 자료와 공지가 올라온다. 또, 학부 홈페이지인 snucse나 학부 단체 채팅방에서 수강생 간의 정보 교환이 이루어진다.
 
   그러나 이런 방식에는 여러 문제점이 있는데, 우선 정보 교환의 창구가 단일화되어있지 않다는 점을 들 수 있다. 이 때문에 수강생은 한 과목에 대한 정보를 얻기 위해서 etl, 연구실 페이지, github, snucse 등의 여러 페이지를 확인해야 한다. 이 과정에서 불편이 초래될 뿐 아니라, 전공생과 복/부전공생 간의 정보 불평등이 발생할 수 있다.
@@ -35,7 +35,7 @@
 
   마지막으로, 수강생은 강의 스케쥴을 각자 캘린더 등을 통해 관리해야 하는데, 강의를 듣는 모든 수강생이 같은 작업을 각자 따로 수행해야 하는 비효율이 발생한다.
 
-## 2.2.      과제 목표 또는 문제 정의, 접근방법
+## 2.2. 과제 목표 또는 문제 정의, 접근방법
  본 프로젝트의 목표는 강의에 대한 정보를 한 데 모아 볼 수 있고, 다른 구독자들과 관련 정보 및 일정을 공유, 수정, 토론할 수 있는 사용자 참여형 강의 관리 웹 서비스를 개발하는 것이다.
 
  앞에서 살펴본 바와 같이 기존의 서비스(eTL, lab homepage, snucse.org)들은 강의 정보의 창구가 단일화되어 있지 않으며 쌍방향 소통이 아니라 일방향 소통이 주를 이루었다. 또한, 학기가 지나면서 이전에 학습에 도움을 주었던 정보들이 매몰되 문제점이 있었다. 또, 전공생과 복/부전공생이나 동기들 간의 정보의 불평등을 야기하는 문제가 있다. 이러한 제한점을 극복하기 위해 필요한 3가지 요구사항은 다음과 같다.
@@ -56,10 +56,10 @@
 
  접근성을 충족시키기 위해서, 새로운 정보, 질문, 토론, 소식의 업로드는 모두 Issue tracker의 형태로 관리한다. 정보의 불평등을 해소하기 위해 글 작성/열람 권한이나 공개 범위 등은 최대한으로 설정한다.
 
-## 2.3.      보고서의 구성
+## 2.3. 보고서의 구성
   본 보고서는 이번 프로젝트인 웹 서비스의 web framework로  채택한 ruby-on-rais에 대해 설명하고, front-end script 등의 프로젝트 개발 환경에 대해 설명한다. 이후 웹 서비스의 모듈화된 기능에 대한 접근 방법과 자세한 specification을 제공하고, 지금까지 구현한 내용과 앞으로 할 작업에 대해 설명한다.
  
-# 3. 	Background Study
+# 3. Background Study
 ## 3.1. 관련 프레임워크 장단점 분석
 ### 3.1.1 web framework
 #### Rails(Ruby on Rails)
@@ -100,7 +100,7 @@ Documentation이 잘 이루어져있으며, Bootstrap과는 달리 명료한 cla
 - ReactJS
 -  semantic-ui-sass
  
-# 4.     Goal/Problem & Requirements
+# 4. Goal/Problem & Requirements
 ## 4.1. 프로젝트의 목적
   해당 프로젝트는 상기한 통합성, 축적성, 접근성을 만족하는 ruby-on-rails 기반 웹 서비스를 구현하는 것을 목적으로 한다. 사용자는 웹을 통해 서비스에 접근할 수 있으며, 계정을 등록할 수 있고, 수강하는 강의를 구독하여 정보를 교환할 수 있으며, calendar를 통해 강의 관련 scheduling을 할 수 있어야 한다.
 
@@ -153,7 +153,7 @@ Documentation이 잘 이루어져있으며, Bootstrap과는 달리 명료한 cla
 ### 4.2.9. Integrated Search
 - 모든 페이지에서 wiki page와 course를 통합적으로 검색할 수 있다.
 
-# 5.     Approach
+# 5. Approach
 ## 5.1.	User
  User 가입, sign in/out, session 관리, email confirm과 User 프로필, User 프로필 페이지, subscribe list, 작성 issue list 등을 각각 2개의 controller로 나누어 모듈화하여 관리한다. 가입, 로그인 등은 rails의 library인 device를 상속하여 사용한다.
 
@@ -278,7 +278,7 @@ Navigation Bar를 눌러 넘어올 수 있는 view이다. Navigation Bar와 Sear
 
 Search Box와 Wiki main page에서 넘어올 수 있는 view이다. Navigation Bar와 Search Box를 가지고 있으며, wiki 문서의 내용을 보여준다.
 
-## 7.2. 	Controller Design Details
+## 7.2. Controller Design Details
 본 프레임워크는 REST API를 사용하며, Rails의 특성상 Controller의 각각의 함수(action)가 각각의 API에 대응된다. Controller별 API Spec은 다음과 같다.
 
 ### 7.2.1 AccountsController
@@ -509,7 +509,7 @@ html: 빈 문서 알림 페이지
 
 
 
-## 7.3. 	Model Schema
+## 7.3. Model Schema
 Rails에서는 DB Query를 직접 작성하는 대신 ActiveRecord 라는 방식을 이용하여 간접적으로 제어하며, 이는 Model이라는 Class로 추상화되어 존재한다. 따라서 여기서는 각 Model의 Schema를 설명하고자 한다.
 
 ### 7.3.1 User
@@ -575,7 +575,7 @@ column | type
 --- | ---
 name | `string`
 
-# 8.     Current Status
+# 8. Current Status
 ## 8.1 Sign-in, Sign-up, Main
 현재 Sign-in, Sign-up을 위한 간단한 홈 view가 구현되어 있으며, 실제로 메일을 통해 가입할 수 있고, 자동 로그인을 설정해 놓으면 임시 Main view로 바로 이동한다. Main view의 issue feed와 calendar는 구현되어 있지 않고, 임시 Course view와 Wiki view로 이동할 수 있다.
 
@@ -587,7 +587,7 @@ Issue의 기초적인 기능과 view가 구현된 상태이다. User issue와 co
 ## 8.4.	Wiki
 간단한 Wiki 기능과 view가 구현된 상태이다. Wiki page를 생성 수정 삭제할 수 있으며, LaTeX 수식과 Markdown 형식을 지원하고, 위키 방식의 링크와 넘어온 문서 표시, redirect, 목차, 문서 간 계층 기능이 구현되어 있다.
  
-# 9.     Future Work
+# 9. Future Work
 앞으로 구현해야 할 사항은 다음과 같다. 기능의 각 부분이 Controller와 그의 Helper로 구성되므로 기능 별로 구분하였다.
 
 - 구현되지 않은 Model(school, professor)과 View(user_profile, calendar)를 구현
@@ -598,7 +598,7 @@ Issue의 기초적인 기능과 view가 구현된 상태이다. User issue와 co
 - Semantic UI와 jQuery 등 js library를 이용한 정적/동적 GUI 디자인 및 편의성 보완
 - 실제 Server 위에서의 hosting과 database 교체
 
-# 10.   Division & Assignment of Work
+# 10. Division & Assignment of Work
 항목
 담당자
  User, Account, Main 구현
@@ -612,4 +612,4 @@ Issue의 기초적인 기능과 view가 구현된 상태이다. User issue와 co
  Calendar 구현
  이수현
  
-# 11.  Schedule
+# 11. Schedule
