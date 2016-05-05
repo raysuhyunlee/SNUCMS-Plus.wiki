@@ -332,8 +332,6 @@ Search Box와 Wiki main page에서 넘어올 수 있는 view이다. Navigation B
 | index | `nil` | html: Render된 wiki/index 페이지의 View Resources | 위키 메인 페이지
 | empty | `title` | html: 빈 문서 알림 페이지
 
-
-
 ## 7.3. Model Schema
 Rails에서는 DB Query를 직접 작성하는 대신 ActiveRecord 라는 방식을 이용하여 간접적으로 제어하며, 이는 Model이라는 Class로 추상화되어 존재한다. 따라서 여기서는 각 Model의 Schema를 설명하고자 한다.
 
@@ -416,7 +414,7 @@ Issue의 test를 위한 간단한 Course view가 구현되어 있다.
 Issue의 기초적인 기능과 view가 구현된 상태이다. User issue와 course issue를 같은 방식으로 관리하기 위해 Rails의 polymorphic 기능을 사용하여 user 혹은 course를 parent로 가질 수 있도록 하였으며, 이 때문에 user, course 이외의 issue parent도 간편하게 추가할 수 있는 상태이다. Issue 생성 시의 text body는 해당 issue의 첫 comment로 등록된다. comment의 경우 view를 따로 갖지 않으며, issue의 show view에서 create, destroy가 가능하다. issue와 comment의 edit 기능은 js를 통해 구현할 예정이므로 따로 view를 갖지 않는다.
 
 ## 8.4.	Wiki
-![wiki main capture](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/capture_wiki_1.png)
+![wiki empty capture](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/capture_wiki_1.png)
 ![wiki page capture](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/capture_wiki_2.png)
 간단한 Wiki 기능과 view가 구현된 상태이다. Wiki page를 생성 수정 삭제할 수 있으며, LaTeX 수식과 Markdown 형식을 지원하고, 위키 방식의 링크와 넘어온 문서 표시, redirect, 목차, 문서 간 계층 기능이 구현되어 있다.
  
