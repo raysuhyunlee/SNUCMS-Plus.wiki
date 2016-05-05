@@ -8,27 +8,17 @@
  
  
 ###Table of Contents
-1 Abstract..................................... 2
-2 Introduction..................................... 2
-3 Background Study..................................... 4
-  3.1 관련 프레임워크 장단점 분석..................................... 4
-  3.2 프로젝트 개발환경..................................... 8
-4 Goal/Problem & Requirements..................................... 8
-5 Approach..................................... 9
-6 Project Architecture..................................... 11
-  6.1 MVC Architecture..................................... 11
-  6.2 Model-View-Controller Architecture Diagram..................................... 11
-  6.3 Controller Composition..................................... 11
-7 Implementation Spec..................................... 11
-  7.1 Front-end User Interface..................................... 11
-  7.2 Controller Design Details..................................... 11
-  7.3 Model Schema..................................... 11
-8 Current Status..................................... 11
-9 Future Work..................................... 11
-10 Division & Assignment of Work..................................... 11
-11 Schedule..................................... 12
- 
-
+* [Abstract](#Abstract)
+* [Introduction](#Introduction)
+* [Background Study](#Background Study)
+* [Goal/Problem & Requirements](#Goal/Problem & Requirements)
+* [Approach](#Approach)
+* [Project Architecture](#Project Architecture)
+* [Implementation Spec](#Implementation Spec)
+* [Current Status](#Current Status)
+* [Future Work](#Future Work)
+* [Division & Assignment of Work](#Division & Assignment of Work)
+* [Schedule](#Schedule)
 
 
 # 1.  Abstract
