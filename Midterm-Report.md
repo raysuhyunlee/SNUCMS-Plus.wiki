@@ -273,6 +273,8 @@ Search Box와 Wiki main page에서 넘어올 수 있는 view이다. Navigation B
 본 프레임워크는 REST API를 사용하며, Rails의 특성상 Controller의 각각의 함수(action)가 각각의 API에 대응된다. Controller별 API Spec은 다음과 같다.
 
 ### 7.2.1 AccountsController
+| action | parameters | responses |
+| --- | --- | --- |
 | sessions/new | 'nil' | html: sign in page
 | sessions/create | 'user_email' 'user_password' | html: main page(signed in), session_token
 | sessions/destroy | 'session_token' | html: main page(with no session)
@@ -284,72 +286,30 @@ Search Box와 Wiki main page에서 넘어올 수 있는 view이다. Navigation B
 | accounts/registrations/destroy | 'user_email' | html: main page
 
 ### 7.2.2 UserController
-
-action
-parameters
-responses
-index
-nil
-html: Render된 user/index 페이지의 View Resources
-subscribe_list
-nil
-json: 구독중인 이슈에 대한 변경사항 리스트
-issue_list
-nil
-json: 사용자가 생성 혹은 참여한 이슈 리스트
+| action | parameters | responses |
+| --- | --- | --- |
+| index | 'nil' | html: Render된 user/index 페이지의 View Resources
+| subscribe_list | 'nil' | json: 구독중인 이슈에 대한 변경사항 리스트
+| issue_list | 'nil' | json: 사용자가 생성 혹은 참여한 이슈 리스트
 
 
 ### 7.2.3 HomeController
-
-action
-parameters
-responses
-index
-nil
-html: Render된 main/index 페이지의 View Resources
-timeline
-nil
-json: 구독중인 강의에 대한 변경사항 리스트
-calendar
-nil
-json: 년/월별 이슈 듀데이트 리스트
-
+| action | parameters | responses |
+| --- | --- | --- |
+| index | 'nil' | html: Render된 main/index 페이지의 View Resources
+| timeline | 'nil' | json: 구독중인 강의에 대한 변경사항 리스트
+| calendar | 'nil' | json: 년/월별 이슈 듀데이트 리스트
 
 ### 7.2.4 CourseController
-
-action
-parameters
-responses
-descriptions
-show
-title
-html: Render된 course/show 페이지의 View Resources
-강의 메인 페이지
-create
-course_info
-json: action 성공 여부
-강의 추가
-delete
-title
-json: action 성공 여부
-강의 삭제
-update
-title
-course_info
-json: action 성공 여부
-강의 정보 수정 
-subscribe
-title
-json: action 성공 여부
-강의 구독 및 구독 해제 
-new
-nil
-html: Render된 course/new 페이지의 View Resources
-강의 추가 페이지
-edit
-title
-html: Render된 course/edit 페이지의 View Resources
-강의 정보 수정 페이지
+| action | parameters | responses | descriptions |
+| --- | --- | --- | --- |
+| show | 'title' | html: Render된 course/show 페이지의 View Resources | 강의 메인 페이지
+| create | 'course_info' | json: action 성공 여부 | 강의 추가
+| delete | 'title' | json: action 성공 여부 | 강의 삭제
+| update | 'title' 'course_info' | json: action 성공 여부 | 강의 정보 수정 
+| subscribe | 'title' | json: action 성공 여부 | 강의 구독 및 구독 해제
+| new | 'nil' | html: Render된 course/new 페이지의 View Resources | 강의 추가 페이지
+| edit | 'title' | html: Render된 course/edit 페이지의 View Resources | 강의 정보 수정 페이지
 
 ### 7.2.5 IssuesController
 
