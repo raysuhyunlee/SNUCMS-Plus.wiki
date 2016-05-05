@@ -529,7 +529,7 @@ issues | | `references :issues`
 wiki | | `belongs_to :wiki`
 past_course | `references :course` | 
 
-## Issue
+### 7.3.3 Issue
 column | type
 --- | ---
 title | `string`
@@ -537,31 +537,31 @@ comments | `references :comment` |
 tag | `reference :tag`|
 timestamp | 
 
-## Comment
+### 7.3.4 Comment
 column | type
 --- | ---
 contents | `text`
 commenter | `reference :user` |
 timestamp | 
 
-## IssueTag
+### 7.3.5 IssueTag
 column | type
 --- | ---
 tag | `string`
 
-## Wiki
+### 7.3.6 Wiki
 column | type
 --- | ---
 title | `string`
 contents | `text`
 
-## Professor
+### 7.3.7 Professor
 column | type | contents
 --- | --- | ---
 name | `string`
 picture | `string` | url of picture
 
-## School
+### 7.3.8 School
 column | type
 --- | ---
 name | `string`
