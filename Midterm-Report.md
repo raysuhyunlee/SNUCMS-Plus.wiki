@@ -1,9 +1,5 @@
-#SLecE
-##[SNU Lecture Environment] 
- 
-###18조 <창의통합설계2 중간보고서>
- 
-###Table of Contents
+#SLecE [SNU Lecture Environment] 
+###18조 창의통합설계2 중간보고서
 * [Abstract](#1-abstract)
 * [Introduction](#2-introduction)
 * [Background Study](#3-background-study)
@@ -16,7 +12,6 @@
 * [Division & Assignment of Work](#10-division--assignment-of-work)
 * [Schedule](#11-schedule)
 
-
 # 1. Abstract
 
  SLecE는 web framework 중 하나인 rails를 이용하여 course에 대한 feed service, scheduling service, issue tracking service, wiki service 등을 제공하는 통합 platform을 제작하는 것을 목적으로 한다.
@@ -316,7 +311,7 @@ user_email
 html: main page
 
 
-## 7.2.2 UserController
+### 7.2.2 UserController
 
 action
 parameters
