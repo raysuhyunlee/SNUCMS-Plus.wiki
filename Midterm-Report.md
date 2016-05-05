@@ -1,16 +1,16 @@
 #SLecE [SNU Lecture Environment] 
 ###18조 창의통합설계2 중간보고서
-* [Abstract](#1-abstract)
-* [Introduction](#2-introduction)
-* [Background Study](#3-background-study)
-* [Goal/Problem & Requirements](#4-goalproblem--requirements)
-* [Approach](#5-approach)
-* [Project Architecture](#6-project-architecture)
-* [Implementation Spec](#7-implementation-spec)
-* [Current Status](#8-current-status)
-* [Future Work](#9-future-work)
-* [Division & Assignment of Work](#10-division--assignment-of-work)
-* [Schedule](#11-schedule)
+* [1. Abstract](#1-abstract)
+* [2. Introduction](#2-introduction)
+* [3. Background Study](#3-background-study)
+* [4. Goal/Problem & Requirements](#4-goalproblem--requirements)
+* [5. Approach](#5-approach)
+* [6. Project Architecture](#6-project-architecture)
+* [7. Implementation Spec](#7-implementation-spec)
+* [8. Current Status](#8-current-status)
+* [9. Future Work](#9-future-work)
+* [10. Division & Assignment of Work](#10-division--assignment-of-work)
+* [11. Schedule](#11-schedule)
 
 # 1. Abstract
 
