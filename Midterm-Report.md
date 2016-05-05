@@ -8,17 +8,17 @@
  
  
 ###Table of Contents
-* [Abstract](#1.-abstract)
-* [Introduction](#2.-introduction)
-* [Background Study](#3. Background Study)
-* [Goal/Problem & Requirements](#4. Goal/Problem & Requirements)
-* [Approach](#5. Approach)
-* [Project Architecture](#6. Project Architecture)
-* [Implementation Spec](#7. Implementation Spec)
-* [Current Status](#8. Current Status)
-* [Future Work](#9. Future Work)
-* [Division & Assignment of Work](#10. Division & Assignment of Work)
-* [Schedule](#11. Schedule)
+* [Abstract](#1-abstract)
+* [Introduction](#2-introduction)
+* [Background Study](#3-background-study)
+* [Goal/Problem & Requirements](#4-goal-problem--requirements)
+* [Approach](#5-approach)
+* [Project Architecture](#6-project-architecture)
+* [Implementation Spec](#7-implementation-spec)
+* [Current Status](#8-Current-status)
+* [Future Work](#9-future-work)
+* [Division & Assignment of Work](#10.-division--assignment-of-work)
+* [Schedule](#11-schedule)
 
 
 # 1. Abstract
