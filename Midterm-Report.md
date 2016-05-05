@@ -273,43 +273,15 @@ Search Box와 Wiki main page에서 넘어올 수 있는 view이다. Navigation B
 본 프레임워크는 REST API를 사용하며, Rails의 특성상 Controller의 각각의 함수(action)가 각각의 API에 대응된다. Controller별 API Spec은 다음과 같다.
 
 ### 7.2.1 AccountsController
-
-action
-parameters
-responses
-sessions/new
-nil
-html: sign in page
-sessions/create
-user_email
-user_password
-html: main page(signed in)
-session_token
-sessions/destroy
-session_token
-html: main page(with no session)
-accounts/registrations/cancel
-nil
-html: main page(with no session)
-accounts/registrations/create
-user_email
-user_password
-user_info
-html: main page(with no session)
-accounts/registrations/new
-nil
-html: sign up page
-accounts/registrations/edit
-nil
-html: account edit page
-accounts/registrations/update
-user_password
-user_info
-html: user index page
-accounts/registrations/destroy
-user_email
-html: main page
-
+| sessions/new | 'nil' | html: sign in page
+| sessions/create | 'user_email' 'user_password' | html: main page(signed in), session_token
+| sessions/destroy | 'session_token' | html: main page(with no session)
+| accounts/registrations/cancel | 'nil' | html: main page(with no session)
+| accounts/registrations/create | 'user_email' 'user_password' 'user_info' | html: main page(with no session)
+| accounts/registrations/new | 'nil' | html: sign up page
+| accounts/registrations/edit | 'nil' | html: account edit page
+| accounts/registrations/update | 'user_password' 'user_info' | html: user index page
+| accounts/registrations/destroy | 'user_email' | html: main page
 
 ### 7.2.2 UserController
 
