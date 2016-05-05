@@ -402,14 +402,22 @@ name | `string`
 
 # 8. Current Status
 ## 8.1 Sign-in, Sign-up, Main
+![sign in capture](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/capture_main.png)
+![sign up capture](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/capture_signup.png)
 현재 Sign-in, Sign-up을 위한 간단한 홈 view가 구현되어 있으며, 실제로 메일을 통해 가입할 수 있고, 자동 로그인을 설정해 놓으면 임시 Main view로 바로 이동한다. Main view의 issue feed와 calendar는 구현되어 있지 않고, 임시 Course view와 Wiki view로 이동할 수 있다.
 
 ## 8.2. Course
+![courses capture](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/capture_courses.png)
 Issue의 test를 위한 간단한 Course view가 구현되어 있다.
+
 ## 8.3.	Issue
+![issues capture](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/capture_issues.png)
+![comment capture](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/capture_comment.png)
 Issue의 기초적인 기능과 view가 구현된 상태이다. User issue와 course issue를 같은 방식으로 관리하기 위해 Rails의 polymorphic 기능을 사용하여 user 혹은 course를 parent로 가질 수 있도록 하였으며, 이 때문에 user, course 이외의 issue parent도 간편하게 추가할 수 있는 상태이다. Issue 생성 시의 text body는 해당 issue의 첫 comment로 등록된다. comment의 경우 view를 따로 갖지 않으며, issue의 show view에서 create, destroy가 가능하다. issue와 comment의 edit 기능은 js를 통해 구현할 예정이므로 따로 view를 갖지 않는다.
 
 ## 8.4.	Wiki
+![wiki main capture](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/capture_wiki_1.png)
+![wiki page capture](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/capture_wiki_2.png)
 간단한 Wiki 기능과 view가 구현된 상태이다. Wiki page를 생성 수정 삭제할 수 있으며, LaTeX 수식과 Markdown 형식을 지원하고, 위키 방식의 링크와 넘어온 문서 표시, redirect, 목차, 문서 간 계층 기능이 구현되어 있다.
  
 # 9. Future Work
