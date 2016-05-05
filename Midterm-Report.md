@@ -1,4 +1,4 @@
-****#SLecE [SNU Lecture Environment] 
+#SLecE [SNU Lecture Environment] 
 ###18조 창의통합설계2 중간보고서
 * [1. Abstract](#1-abstract)
 * [2. Introduction](#2-introduction)
