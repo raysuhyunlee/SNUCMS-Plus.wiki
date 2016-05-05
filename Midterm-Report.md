@@ -1,11 +1,7 @@
-###<창의통합설계2 중간보고서>
- 
- 
 #SLecE
-#[SNU Lecture Environment] 
+##[SNU Lecture Environment] 
  
-###18조
- 
+###18조 <창의통합설계2 중간보고서>
  
 ###Table of Contents
 * [Abstract](#1-abstract)
