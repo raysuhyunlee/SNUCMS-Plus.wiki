@@ -219,54 +219,48 @@ Documentation이 잘 이루어져있으며, Bootstrap과는 달리 명료한 cla
 Front-end UI는 여러 개의 view 페이지로 구성되어 있다. 각각의 view에 대한 mockup과 그 세부 사항은 다음과 같다.
 
 ### 7.1.1. Login Page
-
-
+![Sign-in email page](https://github.com/RaySuhyunLee/SNUCMS-Plus/raw/mockup_images/Login%20Page%20(logout).png)
 처음 접속하면 위와 같은 로그인 페이지가 뜬다. 로그인 페이지의 상단에는 계정 이메일을 입력할 수 있는 로그인 폼이 위치하고 본 서비스에 대한 설명 문서가 그 뒤를 따른다. 이메일을 입력하고 next 버튼을 누르면 아래의 password 입력 form이 나타난다.
-
-
-
+![Sign-in password page](https://github.com/RaySuhyunLee/SNUCMS-Plus/raw/mockup_images/Login%20Page%20(login).png)
 위와 같이 email을 입력하면 Account 정보를 조회한 뒤에 해당 계정이 존재할 경우 계정명과 함께 password 입력 창이 뜬다. Password를 입력하고 Next를 누르면 Main Page(7.1.3)로 이동한다. 해당 계정이 존재하지 않을 경우 Sign Up Page(7.1.3)으로 이동할 수 있다.
 
-
 ### 7.1.2. Sign Up Page
-
-
+![Sign-up page](https://github.com/RaySuhyunLee/SNUCMS-Plus/raw/mockup_images/Login%20Page%20(sign%20up).png)
 회원가입 창은 위와 같이 계정 정보를 입력할 수 있는 form으로 구성된다. 계정 생성에 필요한 정보를 입력하고 Done 버튼을 누르면 email verification을 거쳐 계정이 생성된다.
 
 
 ### 7.1.3. Main Page
-
-
+![Main page](https://github.com/RaySuhyunLee/SNUCMS-Plus/raw/mockup_images/Main%20Page%20(timeline).png)
 로그인 상태에서 접속할 수 있는 메인 view이다. 크게 Navication Bar와 Search Box, 그리고 구독하고 있는 과목들의 issue tracker로 구성되어 있다. issue tracker 위의 toggle button에 따라서 각 course에 해당하는 원형 아이콘을 누르면 해당 course의 issue를 filtering 하거나 course page로 이동할 수 있다. 이 issue tracker는 subscribe 중인 강의에 어떤 issue가 등록되었는지 알린다.
 
 ### 7.1.4. Calendar Page
-
+![Calendar](https://github.com/RaySuhyunLee/SNUCMS-Plus/raw/mockup_images/Main%20Page%20(calendar).png)
 메인 view에서 넘어올 수 있는 calendar view이다. 대부분의 페이지가 공통으로 갖는 Navigation Bar와 Search Box를 가지고 있으며, 구독하는 과목의 기한 있는 issue와 personal issue가 등록된 calendar를 보여준다. Main page와 마찬가지로 toggle button에 따라서 각 course에 해당하는 원형 아이콘을 누르면 해당 course의 issue를 filtering 하거나 course page로 이동할 수 있다.
 
 ### 7.1.5. User Page
-
+![User page](https://github.com/RaySuhyunLee/SNUCMS-Plus/raw/mockup_images/User%20Page.png)
 Navigation Bar의 user button을 통해 넘어올 수 있는 view이다. Navigation Bar와 Search Box를 가지고 있으며, 개인 정보와 개인 issue tracker를 보여준다. 이 개인 issue tracker는 자신이 관여한 issue의 변경사항과 comment, 자신이 작성한 coemment의 변경사항 등을 알린다.
 
 ### 7.1.6. Course Page
-
+![Course page](https://github.com/RaySuhyunLee/SNUCMS-Plus/raw/mockup_images/Cource%20Page.png)
 각 강의를 나타내는 원형 button을 누르거나, search bar를 통해 넘어올 수 있는 view이다. Navigation Bar와 Search Box를 가지고 있으며, 기본적인 강의 정보와 강의 별 issue tracker를 제공한다.
 
-### 7.1.7. Issues Page
-
+### 7.1.7. Issue board Page
+![Issue board page](https://github.com/RaySuhyunLee/SNUCMS-Plus/raw/mockup_images/Issue%20Page%20(index).png)
 각 강의 별 페이지에서 issue borad button을 눌러 넘어올 수 있는 view이다. Navigation Bar와 Search Box를 가지고 있으며, 강의와 관련된 issue를 모아 볼 수 있다. 년도와 학기를 선택하여 같은 강의의 이전 issue board로 이동할 수 있다.
 
 ### 7.1.8. Issue Page
-
+![issue page](https://github.com/RaySuhyunLee/SNUCMS-Plus/raw/mockup_images/Issue%20Page%20(entry).png)
 issue board에서 issue를 누르거나 issue tracker에서 issue를 눌러서 넘어올 수 있는 view이다. Navigation Bar와 Search Box를 가지고 있으며, 해당 issue의 기본적인 정보와 comment 들을 보여준다.
-
+![comment page](https://github.com/RaySuhyunLee/SNUCMS-Plus/raw/mockup_images/Issue%20Page%20(comment).png)
 같은 view의 아랫단 에는 새로운 comment를 추가할 수 있는 부분이 있다.
 
 ### 7.1.9. Wiki Main Page
-
+![wiki main page](https://github.com/RaySuhyunLee/SNUCMS-Plus/raw/mockup_images/Wiki%20Page%20(main).png)
 Navigation Bar를 눌러 넘어올 수 있는 view이다. Navigation Bar와 Search Box를 가지고 있으며, wiki의 정보와 사용법, 최근 수정된 wiki page 등을 보여준다.
 
 ### 7.1.10. Wiki Document Page
-
+![wiki document page](https://github.com/RaySuhyunLee/SNUCMS-Plus/raw/mockup_images/Wiki%20Page%20(entry).png)
 Search Box와 Wiki main page에서 넘어올 수 있는 view이다. Navigation Bar와 Search Box를 가지고 있으며, wiki 문서의 내용을 보여준다.
 
 ## 7.2. Controller Design Details
