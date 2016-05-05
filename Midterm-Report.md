@@ -11,13 +11,13 @@
 * [Abstract](#1-abstract)
 * [Introduction](#2-introduction)
 * [Background Study](#3-background-study)
-* [Goal/Problem & Requirements](#4-goal-problem--requirements)
+* [Goal/Problem & Requirements](#4-goalproblem--requirements)
 * [Approach](#5-approach)
 * [Project Architecture](#6-project-architecture)
 * [Implementation Spec](#7-implementation-spec)
-* [Current Status](#8-Current-status)
+* [Current Status](#8-current-status)
 * [Future Work](#9-future-work)
-* [Division & Assignment of Work](#10.-division--assignment-of-work)
+* [Division & Assignment of Work](#10-division--assignment-of-work)
 * [Schedule](#11-schedule)
 
 
