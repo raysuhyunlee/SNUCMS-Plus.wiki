@@ -217,6 +217,8 @@ Comment Controller는 issue에 종속되는 comment를 관리하는 controller�
 ![wiki controller](https://github.com/RaySuhyunLee/SNUCMS-Plus/raw/mockup_images/Wiki.png)
 
 Wiki Controller는 wiki page를 관리하는 controller로, wiki 등의 view에서 요청을 받아 wiki model의 정보를 확인, 생성, 수정한다. Action으로는 show, create, delete, update, new, edit 등이 있다.
+#### Race Condition Handling
+복수의 사용자가 동시에 위키 페이지를 수정할 경우 race condition이 발생할 수 있다. 이 경우 수정 창에서 주기적으로 ajax request를 보내 해당 문서의 수정 여부를 확인하고, 작성 도중 글이 수정되었을 경우 사용자에게 이를 알리고 저장 버튼을 비활성화하여 race condition을 방지한다.
 
 # 7. Implementation Spec
 ## 7.1.  Front-end User Interface
