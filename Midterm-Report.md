@@ -203,18 +203,18 @@ User Controller는 사용자 정보를 관리하는 controller로, user personal
 Home Controller는 home view에 대응하는 controller로, home view에서 요청을 받아 user, course model의 정보를 확인, 생성, 수정한다. Action으로는 index, timeline, calendar 등이 있다.
 
 ### 6.3.3. Course Controller
-![course controller](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/Course.png)
+![course controller](https://github.com/RaySuhyunLee/SNUCMS-Plus/raw/mockup_images/Course.png)
 
 Course Controller는 강의를 관리하는 controller로, course view에서 요청을 받아 course model의 정보를 확인, 생성, 수정한다. Action으로는 show, create, delete, update, subscribe, new edit 등이 있다.
 
 ### 6.3.4. Issue, Comment Controller
-![issue comment controller](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/Issue_Comment.png)
+![issue comment controller](https://github.com/RaySuhyunLee/SNUCMS-Plus/raw/mockup_images/Issue_Comment.png)
 
 Issue Controller는 issue를 관리하는 controller로, board, issue 등의 view에서 요청을 받아 issue model의 정보를 확인, 생성, 수정한다. Action으로는 show, create, delete, update, subscribe, new, index 등이 있다.
 Comment Controller는 issue에 종속되는 comment를 관리하는 controller로, issue 등의 view에서 요청을 받아 comment model의 정보를 확인, 생성, 수정한다. Action으로는 create, delete, update 등이 있다.
 
 ### 6.3.5. Wiki Controller
-![wiki controller](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/Wiki.png)
+![wiki controller](https://github.com/RaySuhyunLee/SNUCMS-Plus/raw/mockup_images/Wiki.png)
 
 Wiki Controller는 wiki page를 관리하는 controller로, wiki 등의 view에서 요청을 받아 wiki model의 정보를 확인, 생성, 수정한다. Action으로는 show, create, delete, update, new, edit 등이 있다.
 
@@ -408,22 +408,22 @@ name | `string`
 
 # 8. Current Status
 ## 8.1 Sign-in, Sign-up, Main
-![sign in capture](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/capture_main.png)
-![sign up capture](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/capture_signup.png)
+![sign in capture](https://github.com/RaySuhyunLee/SNUCMS-Plus/raw/mockup_images/capture_main.png)
+![sign up capture](https://github.com/RaySuhyunLee/SNUCMS-Plus/raw/mockup_images/capture_signup.png)
 현재 Sign-in, Sign-up을 위한 간단한 홈 view가 구현되어 있으며, 실제로 메일을 통해 가입할 수 있고, 자동 로그인을 설정해 놓으면 임시 Main view로 바로 이동한다. Main view의 issue feed와 calendar는 구현되어 있지 않고, 임시 Course view와 Wiki view로 이동할 수 있다.
 
 ## 8.2. Course
-![courses capture](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/capture_courses.png)
+![courses capture](https://github.com/RaySuhyunLee/SNUCMS-Plus/raw/mockup_images/capture_courses.png)
 Issue의 test를 위한 간단한 Course view가 구현되어 있다.
 
 ## 8.3.	Issue
-![issues capture](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/capture_issues.png)
-![comment capture](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/capture_comment.png)
+![issues capture](https://github.com/RaySuhyunLee/SNUCMS-Plus/raw/mockup_images/capture_issues.png)
+![comment capture](https://github.com/RaySuhyunLee/SNUCMS-Plus/raw/mockup_images/capture_comment.png)
 Issue의 기초적인 기능과 view가 구현된 상태이다. User issue와 course issue를 같은 방식으로 관리하기 위해 Rails의 polymorphic 기능을 사용하여 user 혹은 course를 parent로 가질 수 있도록 하였으며, 이 때문에 user, course 이외의 issue parent도 간편하게 추가할 수 있는 상태이다. Issue 생성 시의 text body는 해당 issue의 첫 comment로 등록된다. comment의 경우 view를 따로 갖지 않으며, issue의 show view에서 create, destroy가 가능하다. issue와 comment의 edit 기능은 js를 통해 구현할 예정이므로 따로 view를 갖지 않는다.
 
 ## 8.4.	Wiki
-![wiki empty capture](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/capture_wiki_1.png)
-![wiki page capture](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/capture_wiki_2.png)
+![wiki empty capture](https://github.com/RaySuhyunLee/SNUCMS-Plus/raw/mockup_images/capture_wiki_1.png)
+![wiki page capture](https://github.com/RaySuhyunLee/SNUCMS-Plus/raw/mockup_images/capture_wiki_2.png)
 간단한 Wiki 기능과 view가 구현된 상태이다. Wiki page를 생성 수정 삭제할 수 있으며, LaTeX 수식과 Markdown 형식을 지원하고, 위키 방식의 링크와 넘어온 문서 표시, redirect, 목차, 문서 간 계층 기능이 구현되어 있다.
  
 # 9. Future Work
@@ -447,4 +447,4 @@ Issue의 기초적인 기능과 view가 구현된 상태이다. User issue와 co
 | Calendar 구현 | 이수현
  
 # 11. Schedule
-![schedule chart](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/chart%20image.png)
+![schedule chart](https://github.com/RaySuhyunLee/SNUCMS-Plus/raw/mockup_images/chart%20image.png)
