@@ -146,6 +146,10 @@ Documentation이 잘 이루어져있으며, Bootstrap과는 달리 명료한 cla
 ### 4.2.9. Integrated Search
 - 모든 페이지에서 wiki page와 course를 통합적으로 검색할 수 있다.
 
+### 4.2.10 동시 접속자에 대한 수용성, 서버 안정성
+- 100명 이하의 동시 접속을 잘 처리하며 서버가 안정적이어야 한다.
+- 문서의 동시 편집과 같은 race condition을 잘 처리한다.
+
 # 5. Approach
 ## 5.1.	User
  User 가입, sign in/out, session 관리, email confirm과 User 프로필, User 프로필 페이지, subscribe list, 작성 issue list 등을 각각 2개의 controller로 나누어 모듈화하여 관리한다. 가입, 로그인 등은 rails의 library인 device를 상속하여 사용한다.
@@ -164,6 +168,9 @@ Documentation이 잘 이루어져있으며, Bootstrap과는 달리 명료한 cla
 ## 5.5.	Integrated Search
  User의 접근 기록과 다른 user들의 접근 기록을 이용하여 자동 완성 기능을 보완한다.
 
+## 5.6. 동시 접속자에 대한 수용성, 서버 안정성
+ 수많은 동시 접속자를 수용할 때, '클라우드'는 유연하고 비용이 저렴한 IT리소스에 대한 빠른 액세스를 제공한다. 클라우드 컴퓨팅을 사용하면 
+ 비싼 서버를 사서 쓴다.
  	
 # 6. Project Architecture
   본 프로젝트에서는 Ruby-on-Rails의 특성인 MVC architecture에 따라 프로젝트의 architecture를 Model, View, Controler의 세 단위로 모듈화 한다. 6. 에서는 이 Model-View-Controller Architecture와 그 세부사항에 대해 설명할 것이다.
@@ -180,7 +187,7 @@ Documentation이 잘 이루어져있으며, Bootstrap과는 달리 명료한 cla
  2002년 11월 W3C는 미래의 웹 애플리케이션에 사용될 X폼즈(XForms) 아키텍처에 MVC 구조가 포함되도록 투표하여 가결하였다. 이 규격은 XHTML 2.0 규격에 바로 통합될 것이다. 현재 20개가 넘는 업체가 애플리케이션 스텍에 MVC가 통합된 X폼즈 프레임워크를 지원하고 있다. - wikipedia/MVC
 
 ## 6.2. Model-View-Controller Architecture Diagram
-![MVC architecture diagram](https://github.com/RaySuhyunLee/SNUCMS-Plus/law/mockup_images/MVC%20arcitecture.png)
+![MVC architecture diagram](https://github.com/RaySuhyunLee/SNUCMS-Plus/raw/mockup_images/MVC%20arcitecture.png)
   위의 diagram은 위에서 아래로 각각 간략화한 VIew - Controller - Model 들의 내용과 그 관계를 나타낸다.
 
 - Model - Controller connection은 Rails built-in API를 통해 이루어진다.
