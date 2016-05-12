@@ -12,6 +12,7 @@
 * [9. Future Work](#9-future-work)
 * [10. Division & Assignment of Work](#10-division--assignment-of-work)
 * [11. Schedule](#11-schedule)
+* [12. Demo plan](#12-demo-plan)
 
 # 1. Abstract
 
@@ -457,3 +458,22 @@ Issue의 기초적인 기능과 view가 구현된 상태이다. User issue와 co
  
 # 11. Schedule
 ![schedule chart](https://github.com/RaySuhyunLee/SNUCMS-Plus/raw/mockup_images/chart%20image.png)
+
+# 12. Demo plan
+## 12.1. Sign in
+메인 페이지에서 정보 입력하여 미리 여러 강의 subscribe해 둔 계정으로 sign in
+
+## 12.2. Main page
+메인에서 Issue feed와 calendar 확인
+과목별 toogle 기능 시연
+이슈 바로가기 기능 시연
+
+## 12.3. Search a course
+강좌 검색 후 접속
+
+## 12.4. Issue
+해당 강좌의 Issue list 조회
+issue 확인, comment 작성, 수정
+
+## 12.5. Wiki
+wiki page 검색, 편집
