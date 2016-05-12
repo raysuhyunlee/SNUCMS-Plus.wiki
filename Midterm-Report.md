@@ -163,7 +163,7 @@ Documentation이 잘 이루어져있으며, Bootstrap과는 달리 명료한 cla
  Issue의 작성 시 view에서 마지막으로 render하기 전에 markdown rendering과 latex equation rendering 등의 rich text와 Wiki로 쉽게 링크를 할 수 있도록 하는 문법 등을 지원하도록 pre-processing한다.
 
 ## 5.4.	Wiki
- Wiki는 다른 모듈과의 호환성을 위해 직접 engine을 구현하여 사용한다. Engine의 실제 구현은 rails의 Rest API와 markdown renderer gem을 수정, 이용한다.
+ Wiki는 다른 모듈과의 호환성을 위해 직접 engine을 구현하여 사용한다. Engine의 실제 구현은 rails의 Rest API와 markdown renderer gem을 수정, 이용한다. Wiki page이 동시 수정을 막는다.
 
 ## 5.5.	Integrated Search
  User의 접근 기록과 다른 user들의 접근 기록을 이용하여 자동 완성 기능을 보완한다.
