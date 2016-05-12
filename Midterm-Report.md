@@ -1,4 +1,5 @@
-# 샤과밭 [Shagwabat - 서울대학교 강의 정보 공유 서비스] 
+# 샤과밭
+[Shagwabat - 서울대학교 강의 정보 공유 서비스] 
 ### 18조 창의통합설계2 중간보고서
 * [1. Abstract](#1-abstract)
 * [2. Introduction](#2-introduction)
