@@ -146,7 +146,7 @@ Documentation이 잘 이루어져있으며, Bootstrap과는 달리 명료한 cla
 ### 4.2.9. Integrated Search
 - 모든 페이지에서 wiki page와 course를 통합적으로 검색할 수 있다.
 
-### 4.2.10 동시 접속자에 대한 수용성, 서버 안정성
+### 4.2.10 Capacity & Scalability
 - 100명 이하의 동시 접속을 잘 처리하며 서버가 안정적이어야 한다.
 - 문서의 동시 편집과 같은 race condition을 잘 처리한다.
 
@@ -168,10 +168,9 @@ Documentation이 잘 이루어져있으며, Bootstrap과는 달리 명료한 cla
 ## 5.5.	Integrated Search
  User의 접근 기록과 다른 user들의 접근 기록을 이용하여 자동 완성 기능을 보완한다.
 
-## 5.6. 동시 접속자에 대한 수용성, 서버 안정성
- 수많은 동시 접속자를 수용할 때, '클라우드'는 유연하고 비용이 저렴한 IT리소스에 대한 빠른 액세스를 제공한다. 클라우드 컴퓨팅을 사용하면 
- 비싼 서버를 사서 쓴다.
- 	
+## 5.6. Capacity & Scalability
+ 수많은 동시 접속자를 수용할 때, '클라우드'는 유연하고 비용이 저렴한 IT리소스에 대한 빠른 액세스를 제공한다. 좋은 클라우드 컴퓨팅 서비스를 사용하면 수용성 문제를 해결할 수 있을 뿐만 아니라, 규모의 변화에 자동으로 대응할 수 있다.
+
 # 6. Project Architecture
   본 프로젝트에서는 Ruby-on-Rails의 특성인 MVC architecture에 따라 프로젝트의 architecture를 Model, View, Controler의 세 단위로 모듈화 한다. 6. 에서는 이 Model-View-Controller Architecture와 그 세부사항에 대해 설명할 것이다.
 
