@@ -23,8 +23,8 @@
 ## Course
 column | type | remarks
 ---|---|---
-title | `string`
-course_num | `string`
+title | `string` | 강좌이름00X
+course_num | `string` | 41xx.xxx
 school | | `belongs_to :school`
 professor | | `belongs_to :professor`
 urls | | `references :urls`
