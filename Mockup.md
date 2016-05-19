@@ -14,6 +14,7 @@ using "Balsamiq Mockups 3"
 
 ## User page
 ![user page](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/User%20Page.png)
+내가 등록한 Issue, Comment 목록
 
 ## Course page
 ![course page](https://github.com/RaySuhyunLee/SNUCMS-Plus/blob/mockup_images/Cource%20Page.png)
