@@ -12,7 +12,8 @@
 * [9. Result](#9-result)
 * [10. Division & Assignment of Work](#10-division--assignment-of-work)
 * [11. Conclusion](#11-conclusion)
-* [[Appendix] User Manual](#-appendix-user-manual)
+* [12. Library](#12-library)
+* [[Appendix] User Manual](#appendix-user-manual)
 
 # 1. Abstract
 
@@ -52,7 +53,7 @@
  접근성을 충족시키기 위해서, 새로운 정보, 질문, 토론, 소식의 업로드는 모두 Issue tracker의 형태로 관리한다. 정보의 불평등을 해소하기 위해 글 작성/열람 권한이나 공개 범위 등은 최대한으로 설정한다.
 
 ## 2.3. 보고서의 구성
-  본 보고서는 이번 프로젝트인 웹 서비스의 web framework로  채택한 ruby-on-rais에 대해 설명하고, front-end script 등의 프로젝트 개발 환경에 대해 설명한다. 이후 웹 서비스의 모듈화된 기능에 대한 접근 방법과 자세한 specification을 제공하고, 지금까지 구현한 내용과 앞으로 할 작업에 대해 설명한다.
+  본 보고서는 이번 프로젝트인 웹 서비스의 web framework로  채택한 ruby-on-rais에 대해 설명하고, front-end script 등의 프로젝트 개발 환경에 대해 설명한다. 이후 웹 서비스의 모듈화된 기능에 대한 접근 방법과 자세한 specification을 제공하고, 최종적으로 구현한 내용에 대해 설명한다.
  
 # 3. Background Study
 ## 3.1. 관련 프레임워크 장단점 분석
@@ -82,18 +83,19 @@ Pixel을 사용하는 다른 framework와는 달리 REM을 사용하여 반응�
 
 #### Semantic UI 
 Documentation이 잘 이루어져있으며, Bootstrap과는 달리 명료한 class name을 사용하여 가독성이 우수하다. 다만 JS plugin에 버그가 많고 기기별 최적화가 잘 이루어지지 않았다는 단점이 있다.
+
 ## 3.2.  프로젝트 개발환경
 본 서비스는 serverside framework로 Rails 웹 프레임워크를 사용하며, 개발 언어로 ruby를 사용한다. Frontend script로는 javascript의 차기 표준인 ES6를 사용하며, 이와 함께 JQuery와 ReactJS를 사용한다. Frontend framework로는 Semantic UI를 사용한다. 물리 서버로는 현재 ubuntu linux 또는 osx를 이용하여 개발을 진행하고 있으며, launching용 서버로는 linux를 사용할 계획이다. 서버 소프트웨어의 경우 개발용으로 WEBrick을 사용하고 있으며, launching용으로 사용할 서버 소프트웨어는 추후 논의를 통해 정할 계획이다.  
 버전 정보를 포함한 구체적인 개발환경은 다음과 같다. 
 
--  Ubuntu LTS 14.04
+- Ubuntu LTS 14.04
 - OSX Yosemite 10.10.5
 - Rails 4.2.4
 - Ruby 2.2.3p173
 - ES6
 - JQuery (latest version)
 - ReactJS
--  semantic-ui-sass
+- semantic-ui-sass
  
 # 4. Goal/Problem & Requirements
 ## 4.1. 프로젝트의 목적
@@ -107,24 +109,25 @@ Documentation이 잘 이루어져있으며, Bootstrap과는 달리 명료한 cla
 - user의 profile을 수정할 수 있다.
 
 ### 4.2.2. Access Control
-- issue와 comment의 create/modify 권한은 해당 강의를 subscribe 하는 user에게만 부여된다.
-- course 정보 및 issue와 comment의 read 권한은 모든 user에게 부여된다.
-- issue와 comment의 delete 권한은 해당 issue 혹은 comment를 작성한 user에게만 부여된다.
+- issue의 read/create/modify/delete 권한은 모든 user에게 부여된다.
+- comment의 read/create 권한은 모든 user에게 부여된다.
+- comment의 modify/delete 권한은 해당 comment를 작성한 user에게만 부여된다. 
+- course의 read/create/modify/delete 권한은 모든 user에게 부여된다.
 - wiki page의 read/create/modify 권한은 모든 user에게 부여된다.
 - 특정 course에 종속된 wiki page가 아닌 경우, delete 권한은 모든 user에게 부여된다.
-- 특정 course에 종속된 wiki page의 경우, 오직 course가 삭제될 때에만 같이 삭제된다.
+- 특정 course에 종속된 wiki page의 경우, 삭제될 수 없다.
 
 ### 4.2.3. Courses
 - user가 subscribe/unsubscribe 할 수 있다.
-- subscriber가 접근할 수 있는 course 별 issue tracker와 wiki page를 제공한다.
-- 매 학기 관리자가 강의 list를 입력하여 생성하며, 이전에 있었던 강의와 연동하여 wiki page를 하나로 갖도록 한다.
+- user가 접근할 수 있는 course 별 issue tracker와 wiki page를 제공한다.
+- user가 매 학기 새로 생성하며, 이 때 이전에 있었던 강의와 연동하여 wiki page를 하나로 갖도록 한다.
 
 ### 4.2.4. Wiki
-- User가 원하는 wiki page를 read/create/modify/delete 할 수 있다.
+- course에 종속되지 않았다면 user가 원하는 wiki page를 read/create/modify/delete 할 수 있다.
 - 수정 내역은 저장되어 revision 할 수 있다. 
 - Markdown을 비롯한 rich text 기능들을 제공한다.
 - 한 wiki page에서 다른 wki page나 issue를 간편하게 링크할 수 있도록 한다.
-- redirect 기능과 목차 기능, 미리 보기, 임시 저장, 모아보기 등을 지원한다.
+- redirect 기능과 목차 기능, 미리 보기 등을 지원한다.
 
 ### 4.2.5. Issue
 - course subscriber가 질문/토론 등을 issue의 형태로 등록할 수 있고, issue를 subscribe/unsubscribe할 수 있다.
@@ -132,23 +135,27 @@ Documentation이 잘 이루어져있으며, Bootstrap과는 달리 명료한 cla
 - 모든 issue는 comment 들을 가지며, 이슈를 등록할 때 작성한 text body는 그 issue의 첫 comment로 등록된다.
 - course issue와 같은 방식으로 관리되는 개인 issue를 등록할 수 있다.
 
-### 4.2.6. Issue Feed
+### 4.2.6. Main Issue Feed
 - user가 구독한 강의 혹은 개인 이슈를 모아서 보여준다.
 - course 및 개인 issue의 filtering을 지원한다.
 
-### 4.2.7. Issue Tracker
+### 4.2.7. User Issue Feed
+- user가 구독한 이슈 혹은 개인 이슈를 모아서 보여준다.
+- course 및 개인 issue의 filtering을 지원한다.
+
+### 4.2.8. Issue Tracker
 - issue를 tagging 하여 효율적으로 관리, 참조할 수 있다.
 - issue 안에 다른 issue나 wiki page 내용을 간편하게 linking 할 수 있다.
 - course에 등록된 web page를 crawling하여 새 정보를 실시간으로 이슈화한 후 등록한다.
 
-### 4.2.8. Calendar
+### 4.2.9. Calendar
 - personal/course 별 일정을 한꺼번에 혹은 개별로 확인하고 관리할 수 있다.
 - 기한이 있는 강의 issue를 자동적으로 모든 subscriber의 일정에 추가한다.
 
-### 4.2.9. Integrated Search
+### 4.2.10. Integrated Search
 - 모든 페이지에서 wiki page와 course를 통합적으로 검색할 수 있다.
 
-### 4.2.10 Capacity & Scalability
+### 4.2.11 Capacity & Scalability
 - 100명 이하의 동시 접속을 잘 처리하며 서버가 안정적이어야 한다.
 - 문서의 동시 편집과 같은 race condition을 잘 처리한다.
 
@@ -160,7 +167,7 @@ Documentation이 잘 이루어져있으며, Bootstrap과는 달리 명료한 cla
  User의 subscribe list의 course들의 issue list로부터 일정 정보를 받아와 visualize한다. 이때, course를 toggle하여 필요한 일정만 볼 수 있도록 할 때, 새로 고침 없이 rendering할 수 있도록 react를 이용한다.
 
 ## 5.3.	Issue
- Issue는 각 Course 별로 딸려있는 Issue tracker에 종속되고, subscribe하고 있는 User들의 Feed에 추가되도록 MVC pattern을 구성한다. Server에서 Issue의 생성과 due 임박을 감시하여 Issue의 feed를 User가 SLecE를 켜지 않은 상태에서도 email이나 mobile application 등을 통해 notify 할 수 있도록 한다.
+ Issue는 각 Course 별로 딸려있는 Issue tracker에 종속되고, subscribe하고 있는 User들의 Feed에 추가되도록 MVC pattern을 구성한다. Server에서 Issue의 생성과 due 임박을 감시하여 Issue의 feed를 User가 service를 켜지 않은 상태에서도 email이나 mobile application 등을 통해 notify 할 수 있도록 한다.
 
  Issue의 작성 시 view에서 마지막으로 render하기 전에 markdown rendering과 latex equation rendering 등의 rich text와 Wiki로 쉽게 링크를 할 수 있도록 하는 문법 등을 지원하도록 pre-processing한다.
 
@@ -462,6 +469,9 @@ Issue의 기초적인 기능과 view가 구현된 상태이다. User issue와 co
 
 
 ![schedule chart](https://github.com/RaySuhyunLee/SNUCMS-Plus/raw/mockup_images/chart%20image.png)
+
+# 12. Library
+Gemfile gogo
 
 # [Appendix] User Manual
 
