@@ -8,8 +8,8 @@
 * [5. Approach](#5-approach)
 * [6. Project Architecture](#6-project-architecture)
 * [7. Implementation Spec](#7-implementation-spec)
-* [8. Current Status](#8-current-status)
-* [9. Future Work](#9-future-work)
+* [8. Solution](#8-solution)
+* [9. Result](#9-result)
 * [10. Division & Assignment of Work](#10-division--assignment-of-work)
 * [11. Schedule](#11-schedule)
 * [12. Demo plan](#12-demo-plan)
@@ -416,7 +416,9 @@ column | type
 --- | ---
 name | `string`
 
-# 8. Current Status
+# 8. Solution
+
+
 ## 8.1 Sign-in, Sign-up, Main
 ![sign in capture](https://github.com/RaySuhyunLee/SNUCMS-Plus/raw/mockup_images/capture_main.png)
 ![sign up capture](https://github.com/RaySuhyunLee/SNUCMS-Plus/raw/mockup_images/capture_signup.png)
@@ -436,7 +438,7 @@ Issue의 기초적인 기능과 view가 구현된 상태이다. User issue와 co
 ![wiki page capture](https://github.com/RaySuhyunLee/SNUCMS-Plus/raw/mockup_images/capture_wiki_2.png)
 간단한 Wiki 기능과 view가 구현된 상태이다. Wiki page를 생성 수정 삭제할 수 있으며, LaTeX 수식과 Markdown 형식을 지원하고, 위키 방식의 링크와 넘어온 문서 표시, redirect, 목차, 문서 간 계층 기능이 구현되어 있다.
  
-# 9. Future Work
+# 9. Results
 앞으로 구현해야 할 사항은 다음과 같다. 기능의 각 부분이 Controller와 그의 Helper로 구성되므로 기능 별로 구분하였다.
 
 - 구현되지 않은 Model(school, professor)과 View(user_profile, calendar)를 구현
