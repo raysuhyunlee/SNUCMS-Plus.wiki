@@ -463,7 +463,7 @@ Issue의 기초적인 기능과 view가 구현된 상태이다. User issue와 co
 
 ![schedule chart](https://github.com/RaySuhyunLee/SNUCMS-Plus/raw/mockup_images/chart%20image.png)
 
-# 12. [Appendix] User Manual
+# [Appendix] User Manual
 
 
 ## 12.1. Sign in
