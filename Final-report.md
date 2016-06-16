@@ -839,9 +839,6 @@ Implementation specification에 명시된 구현 방식 대로 web service의 �
 source 'https://rubygems.org'
 
 
-# [Appendix2] 사용설명서
-
-
 
 \# Bundle edge Rails instead: gem 'rails', github: 'rails/rails'  
 
