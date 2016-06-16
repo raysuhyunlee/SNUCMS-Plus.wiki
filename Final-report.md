@@ -11,12 +11,12 @@
 * [8. Solution](#8-solution)
 * [9. Result](#9-result)
 * [10. Division & Assignment of Work](#10-division--assignment-of-work)
-* [11. Schedule](#11-schedule)
-* [12. Demo plan](#12-demo-plan)
+* [11. Conclusion](#11-conclusion)
+* [[Appendix] User Manual](#-appendix-user-manual)
 
 # 1. Abstract
 
- SLecE는 web framework 중 하나인 rails를 이용하여 course에 대한 feed service, scheduling service, issue tracking service, wiki service 등을 제공하는 통합 platform을 제작하는 것을 목적으로 한다.
+ 샤과밭은 web framework 중 하나인 ruby-on-rails를 이용하여 course에 대한 feed service, scheduling service, issue tracking service, wiki service 등을 제공하는 통합 platform을 제작하는 것을 목적으로 한다.
 
 # 2. Introduction
 ## 2.1. 프로젝트 수행 동기 및 중요성
@@ -458,10 +458,14 @@ Issue의 기초적인 기능과 view가 구현된 상태이다. User issue와 co
 | Wiki 구현 | 김형모
 | Calendar 구현 | 이수현
  
-# 11. Schedule
+# 11. Conclusion
+
+
 ![schedule chart](https://github.com/RaySuhyunLee/SNUCMS-Plus/raw/mockup_images/chart%20image.png)
 
-# 12. Demo plan
+# 12. [Appendix] User Manual
+
+
 ## 12.1. Sign in
 메인 페이지에서 정보 입력하여 미리 여러 강의 subscribe해 둔 계정으로 sign in
 
