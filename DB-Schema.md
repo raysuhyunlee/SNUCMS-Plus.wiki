@@ -1,3 +1,5 @@
+> **This information is deprecated. Please update me!**
+
 * [User](#user)
 * [Course](#course)
 * [Issue](#issue)
